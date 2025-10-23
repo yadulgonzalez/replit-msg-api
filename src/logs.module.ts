@@ -11,7 +11,6 @@ import { LOG_REPOSITORY } from './domain/logs/log.repository.interface';
       useClass: InMemoryLogRepository,
     },
     SaveLogUseCase,
-    LogConsumer,
   ],
   controllers: [LogConsumer],
 })
